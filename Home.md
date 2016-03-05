@@ -26,6 +26,9 @@ Prtokol lapisan antarmuka jaringan: bertanggung jawab untuk meletakkan frame-fra
 2.3 Addressing
     Protokol TCP/IP menggunakan dua buah skema addressing yang dapat digunakan untuk mengidentifikasikan sebuah komputer dalam sebuah jaringan atau jaringan dalam sebuah internetwork, yakni sebagai berikut:
 IP Addressing yang berupa alamat logis yang terdiri atas 32-bit (empat oktet berukuran 8-bit) yang umumnya ditulis dalam format http://www.xxx.yyy.zzz. Dengan menggunakan subnet mask yang diasosiasikan dengannya, sebuah alamat IP pun dapat dibagi menjadi dua bagian, yakni Network Identifier (NetID) yang dapat mengidentifikasikan jaringan lokal dalam sebuah internetwork dan Host identifier (HostID) yang dapat mengidentifikasikan host dalam jaringan tersebut. Sebagai contoh, alamat 205.116.008.044 dapat dibagi dengan menggunakan subnet mask 255.255.255.000 ke dalam Network ID 205.116.008.000 dan Host ID 44. Alamat IP merupakan kewajiban yang harus ditetapkan untuk sebuah host, yang dapat dilakukan secara manual (statis) atau menggunakan Dynamic Host Configuration Protocol (DHCP) (dinamis).
+
+![](http://image.slidesharecdn.com/pengenalanip-140416211103-phpapp01/95/pengenalan-ip-37-638.jpg?cb=1397682833)
+
 2.4 Pengertian IP Address
 Pengertian IP Address (Internet Protocol Address) adalah suatu identitas numerik yang dilabelkan kepada suatu alat seperti komputer, router atau printer yang terdapat dalam suatu jaringan komputer yang menggunakan internet protocol sebagai sarana komunikasi. IP address memiliki dua fungsi, yakni:
 
@@ -40,6 +43,8 @@ Sebenarnya addressing pada IP address menggunakan bilangan biner. Namun supaya l
 Jika dikonversi menjadi bilangan biner adalah sebagai berikut:
 11000000.10101000.1.1
             Struktur IP address terdiri atas dua bagian yaitu bagian networkID dan hostID. NetworkID menunjukkan ID alamat jaringan tempat host-host berada, sedangkan hostID adalah bagian yang menunjukkan host itu berada. Sederhananya, networkID seperti nama jalan sedangkan hostID adalah nomor rumah dijalan tersebut.
+
+![](http://www.patartambunan.com/wp-content/uploads/2013/12/pembagaian-kelas-ip-address.png)
 
 2.6 Service
 Berikut ini merupakan layanan tradisional yang dapat berjalan pada protokol TCP/IP:
@@ -64,6 +69,9 @@ IP address menggunakan bilangan 32 bit. Sistem ini dikenal dengan nama Internet 
 IP Address Kelas A, merupakan IP address dengan jumlah yang sangat besar, sehingga biasanya digunakan untuk jaringan yang sangat besar dengan jumlah host yang sangat banyak. Contoh penggunaan IP address : 113.46.5.6 , 113 berfungsi sebagai network ID sedangkan 46.5.6 berfungsi sebagai host ID
 IP Address Kelas B, merupakan IP address dengan jumlah host yang sedang, jumlah maksimal host berkisar 65.534 host, sehingga IP ini cocok untuk jaringan dengan jumlah host yang tidak terlalu besar dan tidak terlalu kecil. Contoh penggunaan IP address Kelas B adalah : 132.92.121.1 , 132.92 berfungsi sebagai network ID sedangkan 121.1 berfungsi sebagai host ID.
 IP Address Kelas C, merupakan IP address dengan jumlah host yang sangat kecil sehingga IP address ini digunakan untuk jaringan kecil seperti disekolah-sekolah, dikantor-kantor maupun instansi perumahan, jumlah maksimal host pada IP address ini hanya 254 host. Contoh penggunaan IP Address Kelas C adalah : 192.168.1.2 , 192.168.1 merupakan network ID dan 2 merupakan host ID-nya.
+
+![](https://basobasri.files.wordpress.com/2010/02/class-ip.jpg)
+
 2.9 Subnet Mask
 Nilai subnet mask berfungsi untuk memanajemen jumlah host. Dengan subnet mask, router dapat menentukan bagian mana yang menunjukkan alamat jaringan (Network ID) dan bagian mana yang menunjukkan alamat host (Host ID). Format subnet mask terdiri dari 32 bit yang setiap 8 bitnya di pisahkan dengan tanda titik (dot). Pada subnet mask default, bit yang menunjukkan alamat jaringan di isi dengan biner 1 semua sedang bit yang menunjukkan alamat host di isi dengan biner 0 semua. Berikut merupakan tabel dari subnet mask default.
 2.10 Pengertian Subnetting
@@ -80,6 +88,9 @@ CIDR (Classless Inter-Domain Routing)
 Metode ini digunakan ketika sebuah jaringan komputer akan dibagi menjadi beberapa subnet dengan jumlah host yang sama rata. Misalnya sebuah perusahaan yang memiliki komputer sebanyak 100 unit yang akan dihubungkan atau dikoneksikan dan dibagi sama rata menjadi 5 ruangan yang masing-masing 20 komputer. Contoh tersebut menjelaskan bahwa setiap subnet memiliki jumlah host yang sama rata.
 VLSM (Variable Length Subnet Mask)
 Metode ini digunakan ketika sebuah jaringan komputer akan dibagi menjadi beberapa subnet dengan jumlah host yang sesuai dengan kebutuhan masing-masing subnet. Misalnya sebuah perusahaan akan membangun jaringan komputer yang akan dibagi menjadi 3 divisi dengan masing-masing divisi memiliki 110 host, 12 host, dan 61 host. Berdasarkan ilustrasi tersebut digambarkan bahwa setiap subnet memiliki jumlah host yang tidak sama, sesuai kebutuhan masing-masing subnet.
+
+![](http://3.bp.blogspot.com/-Xp5RpMH51Lw/TicFohmZsYI/AAAAAAAAAE0/vs5xu39EPUQ/s1600/Graphic4.jpg)
+
 2..13 Pengertian Supernetting
 Supernetting merupakan kebalikan dari Subnetting, dimana dalam hal ini penambahan jumlah Host dalam jaringan dilakukan dengan meminjam beberapa bit network untuk dijadikan bit Host dalam membentuk IP-Address pada Supernet, dengan memperhatikan jumlah Nomor Host yang akan digabung.
 Manfaat dari supernetting adalah mempersingkat routing table sebuah router sehingga menghemat memori pada router tersebut.
